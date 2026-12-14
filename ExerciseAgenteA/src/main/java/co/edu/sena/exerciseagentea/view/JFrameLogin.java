@@ -11,8 +11,8 @@ import co.edu.sena.exerciseagentea.utils.MessageUtils;
 
 
 /**
- * Fecha: 10/12/2026
- * @author camilo
+ * Fecha: 11/12/2026
+ * @author Gabriela
  * Objetivo: vista login 
  */
 public class JFrameLogin extends javax.swing.JFrame {

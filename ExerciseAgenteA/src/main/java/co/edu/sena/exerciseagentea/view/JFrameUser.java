@@ -18,8 +18,8 @@ import javax.swing.JOptionPane;
 import javax.swing.table.DefaultTableModel;
 
 /**
- * Fecha: 26 / 11 / 2026
- * @author camilo
+ * Fecha: 11/12/2026
+ * @author Gabriela
  * Objetivo: vista usuario
  */
 public class JFrameUser extends javax.swing.JFrame {
