@@ -1,8 +1,10 @@
+package co.edu.sena.exerciseagentea.model;
+
 /*
  * Click nbfs://nbhost/SystemFileSystem/Templates/Licenses/license-default.txt to change this license
  * Click nbfs://nbhost/SystemFileSystem/Templates/Classes/Class.java to edit this template
  */
-package co.edu.sena.exerciseagentea.model;
+
 
 import java.io.Serializable;
 import java.math.BigDecimal;
@@ -22,9 +24,9 @@ import javax.persistence.Temporal;
 import javax.persistence.TemporalType;
 
 /**
- * Fecha: 11/12/2026
- * @author Gabriela Isaziga Garcia
- * Objetivo: Lote engorde
+ * Fecha: 12/11/2026
+ * @autora gabriela isaziga garcia
+ * Objetivo:  lote engorde
  */
 @Entity
 @Table(name = "fattening_lot")

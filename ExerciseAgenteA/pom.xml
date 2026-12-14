@@ -19,8 +19,8 @@
     </developers>
     <properties>
         <project.build.sourceEncoding>UTF-8</project.build.sourceEncoding>
-        <maven.compiler.release>25</maven.compiler.release>
-        <exec.mainClass>co.edu.sena.exerciseagentea.ExerciseAgenteA</exec.mainClass>
+        <maven.compiler.release>17</maven.compiler.release>
+        <exec.mainClass>co.edu.sena.exerciseagentea.view.JFrameLogin</exec.mainClass>
     </properties>
     <dependencies>
         <dependency>

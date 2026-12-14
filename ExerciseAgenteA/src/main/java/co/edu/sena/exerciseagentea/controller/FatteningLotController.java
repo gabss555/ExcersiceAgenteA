@@ -1,11 +1,11 @@
+package co.edu.sena.exerciseagentea.controller;
+
 /*
  * Click nbfs://nbhost/SystemFileSystem/Templates/Licenses/license-default.txt to change this license
  * Click nbfs://nbhost/SystemFileSystem/Templates/Classes/Class.java to edit this template
  */
-package co.edu.sena.exerciseagentea.controller;
 
-
-
+import co.edu.sena.exerciseagentea.controller.IFatteningLotController;
 import co.edu.sena.exerciseagentea.model.FatteningLot;
 import co.edu.sena.exerciseagentea.persistence.FatteningLotFacade;
 import java.math.BigDecimal;
@@ -13,8 +13,8 @@ import java.util.List;
 
 
 /**
- * Fecha: 11/12/ 2026
- * @author Gabriela Isaziga Garcia
+ * Fecha: 11/12/2026
+ * @autora gabriela isaziga garcia
  * Objetivo: controlador lote de engorde
  */
 public class FatteningLotController implements IFatteningLotController {

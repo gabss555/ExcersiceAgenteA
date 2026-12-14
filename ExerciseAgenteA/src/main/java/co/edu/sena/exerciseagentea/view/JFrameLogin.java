@@ -1,14 +1,18 @@
 package co.edu.sena.exerciseagentea.view;
 
+
+
+
 import co.edu.sena.exerciseagentea.model.User;
 import co.edu.sena.exerciseagentea.persistence.UserFacade;
+import co.edu.sena.exerciseagentea.utils.MenuNavegacion;
 import co.edu.sena.exerciseagentea.utils.MessageUtils;
 
 
 
 /**
- * Fecha: 11/12/2026
- * @author Gabriela Isaziga Garcia
+ * Fecha: 10/12/2026
+ * @author camilo
  * Objetivo: vista login 
  */
 public class JFrameLogin extends javax.swing.JFrame {
@@ -32,17 +36,17 @@ public class JFrameLogin extends javax.swing.JFrame {
         setDefaultCloseOperation(javax.swing.WindowConstants.EXIT_ON_CLOSE);
         setTitle("Iniciar sesión");
 
+        jLabelTitle.setFont(new java.awt.Font("Segoe UI Black", 1, 14)); // NOI18N
         jLabelTitle.setHorizontalAlignment(javax.swing.SwingConstants.CENTER);
         jLabelTitle.setText("Inicio de sesión");
-        jLabelTitle.setFont(new java.awt.Font("Segoe UI Black", 1, 18)); // NOI18N
 
-        jLabelDocument.setText("Documento:");
         jLabelDocument.setFont(new java.awt.Font("Segoe UI Black", 1, 12)); // NOI18N
+        jLabelDocument.setText("Documento:");
 
-        jLabelPassword.setFont(new java.awt.Font("Segoe UI Black", 1, 14)); // NOI18N
+        jLabelPassword.setFont(new java.awt.Font("Segoe UI Black", 1, 12)); // NOI18N
         jLabelPassword.setText("Contraseña:");
 
-        jButtonLogin.setBackground(new java.awt.Color(0, 102, 204));
+        jButtonLogin.setBackground(new java.awt.Color(51, 102, 255));
         jButtonLogin.setFont(new java.awt.Font("Segoe UI Black", 1, 12)); // NOI18N
         jButtonLogin.setText("Ingresar");
         jButtonLogin.addActionListener(new java.awt.event.ActionListener() {

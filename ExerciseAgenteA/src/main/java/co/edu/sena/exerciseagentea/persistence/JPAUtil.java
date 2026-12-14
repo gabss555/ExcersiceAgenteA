@@ -9,12 +9,12 @@ import javax.persistence.EntityManagerFactory;
 import javax.persistence.Persistence;
 
 /**
- * fecha:11/12/2026
- * @autora Gabriela Isaziga Garcia
- * Objetivo: JPA util
+ * fecha: 12/11/2026
+ * @autora gabriela isaziga garcia
+ * objetivo:  JPA
  */
 public class JPAUtil {
-    private static final EntityManagerFactory emf = Persistence.createEntityManagerFactory("co.edu.sena_ExersiceAgenteA_jar_1.0-SNAPSHOTPU");
+    private static final EntityManagerFactory emf = Persistence.createEntityManagerFactory("co.edu.sena_ExerciseAgenteA_jar_1.0-SNAPSHOTPU");
 
     public static EntityManager getEntityManager() {
         return emf.createEntityManager();

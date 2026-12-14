@@ -1,23 +1,20 @@
 package co.edu.sena.exerciseagentea.controller;
 
+
+import co.edu.sena.exerciseagentea.controller.IUserController;
+import co.edu.sena.exerciseagentea.model.User;
+import co.edu.sena.exerciseagentea.persistence.UserFacade;
+import java.util.List;
+
 /*
  * Click nbfs://nbhost/SystemFileSystem/Templates/Licenses/license-default.txt to change this license
  * Click nbfs://nbhost/SystemFileSystem/Templates/Classes/Class.java to edit this template
  */
 
-import co.edu.sena.exerciseagentea.controller.IUserController;
-import co.edu.sena.exerciseagentea.model.User;
-import co.edu.sena.exerciseagentea.persistence.JPAUtil;
-import co.edu.sena.exerciseagentea.persistence.UserFacade;
-import java.util.List;
-import javax.persistence.EntityManager;
-import javax.persistence.NoResultException;
-import javax.persistence.Query;
-
 
 /**
  * Fecha: 11/12/2026
- * @author Gabriela Isaziga Garcia
+ * @autora gabriela isaziga garcia
  * Objetivo: controlador usuario
  */
 public class UserController implements IUserController {
@@ -130,18 +127,6 @@ public class UserController implements IUserController {
     @Override
     public List<User> findAll() throws Exception {
         return userFacade.findAll();
-    }
-        public User login(long document, String password)
-    {
-        try {
-            EntityManager em = JPAUtil.getEntityManager();
-            Query query = em.createQuery("select u from User u where u.document = :document and u.password = :password")
-                    .setParameter("document", document)
-                    .setParameter("password", password);
-            return (User) query.getSingleResult();
-        } catch (NoResultException e){
-            return null;
-        }
     }
     
 }

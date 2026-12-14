@@ -1,18 +1,19 @@
 package co.edu.sena.exerciseagentea.controller;
 
+
+import co.edu.sena.exerciseagentea.controller.ILineController;
+import co.edu.sena.exerciseagentea.model.Line;
+import co.edu.sena.exerciseagentea.persistence.LineFacade;
+import java.util.List;
+
 /*
  * Click nbfs://nbhost/SystemFileSystem/Templates/Licenses/license-default.txt to change this license
  * Click nbfs://nbhost/SystemFileSystem/Templates/Classes/Class.java to edit this template
  */
 
-
-import co.edu.sena.exerciseagentea.model.Line;
-import co.edu.sena.exerciseagentea.persistence.LineFacade;
-import java.util.List;
-
 /**
  * Fecha: 11/12/2026
- * @author Gabriela Isaziga Garcia
+ * @autora gabriela isaziga garcia
  * Objetivo: controlador linea
  */
 public class LineController implements ILineController {
@@ -84,7 +85,7 @@ public class LineController implements ILineController {
             throw new Exception("El id es obligatorio");
         }
         
-        return (Line) lineFacade.find(id);
+        return lineFacade.find(id);
     }
 
     @Override

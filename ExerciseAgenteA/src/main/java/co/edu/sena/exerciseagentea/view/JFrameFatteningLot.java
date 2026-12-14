@@ -1,15 +1,15 @@
+package co.edu.sena.exerciseagentea.view;
+
 /*
  * Click nbfs://nbhost/SystemFileSystem/Templates/Licenses/license-default.txt to change this license
  * Click nbfs://nbhost/SystemFileSystem/Templates/GUIForms/JFrame.java to edit this template
  */
-package co.edu.sena.exerciseagentea.view;
 
-
+import co.edu.sena.exerciseagentea.controller.LineController;
 import co.edu.sena.exerciseagentea.controller.FatteningLotController;
 import co.edu.sena.exerciseagentea.controller.IFatteningLotController;
 import co.edu.sena.exerciseagentea.controller.ILineController;
 import co.edu.sena.exerciseagentea.controller.IShedController;
-import co.edu.sena.exerciseagentea.controller.LineController;
 import co.edu.sena.exerciseagentea.controller.ShedController;
 import co.edu.sena.exerciseagentea.model.FatteningLot;
 import co.edu.sena.exerciseagentea.model.Line;
@@ -24,7 +24,7 @@ import javax.swing.table.DefaultTableModel;
 
 /**
  * Fecha: 11/12/2026
- * @author Gabriela Isaziga Garcia
+ * @autora gabriela isaziga garcia
  * Objetivo: vista FatteningLot
  */
 public class JFrameFatteningLot extends javax.swing.JFrame {
@@ -32,7 +32,7 @@ public class JFrameFatteningLot extends javax.swing.JFrame {
     private static final java.util.logging.Logger logger = java.util.logging.Logger.getLogger(JFrameFatteningLot.class.getName());
     private final IFatteningLotController fatteningLotController = new FatteningLotController();  
     private final IShedController shedController = new ShedController();
-    private final ILineController lineController = new LineController();
+    private final ILineController lineController = (ILineController) new LineController();
     
     /**
      * Creates new form JFrameShed
@@ -134,7 +134,7 @@ public class JFrameFatteningLot extends javax.swing.JFrame {
 
         jLabelTitle.setHorizontalAlignment(javax.swing.SwingConstants.CENTER);
         jLabelTitle.setText("Lote de engorde");
-        jLabelTitle.setFont(new java.awt.Font("Segoe UI Black", 1, 18)); // NOI18N
+        jLabelTitle.setFont(new java.awt.Font("Segoe UI Black", 1, 14)); // NOI18N
 
         jLabelCode.setText("Código:");
         jLabelCode.setFont(new java.awt.Font("Segoe UI Black", 1, 12)); // NOI18N
@@ -146,28 +146,27 @@ public class JFrameFatteningLot extends javax.swing.JFrame {
         jLabelShed.setFont(new java.awt.Font("Segoe UI Black", 1, 12)); // NOI18N
 
         jButtonInsert.setText("Crear");
-        jButtonInsert.setBackground(new java.awt.Color(0, 102, 255));
-        jButtonInsert.setFocusable(false);
-        jButtonInsert.setFont(new java.awt.Font("Segoe UI Black", 1, 14)); // NOI18N
+        jButtonInsert.setBackground(new java.awt.Color(51, 102, 255));
+        jButtonInsert.setFont(new java.awt.Font("Segoe UI Black", 1, 12)); // NOI18N
         jButtonInsert.setForeground(new java.awt.Color(255, 255, 255));
         jButtonInsert.addActionListener(this::jButtonInsertActionPerformed);
 
         jButtonUpdate.setText("Modificar");
-        jButtonUpdate.setBackground(new java.awt.Color(255, 153, 51));
+        jButtonUpdate.setBackground(new java.awt.Color(51, 102, 255));
         jButtonUpdate.setEnabled(false);
         jButtonUpdate.setFont(new java.awt.Font("Segoe UI Black", 1, 12)); // NOI18N
         jButtonUpdate.setForeground(new java.awt.Color(255, 255, 255));
         jButtonUpdate.addActionListener(this::jButtonUpdateActionPerformed);
 
         jButtonDelete.setText("Eliminar");
-        jButtonDelete.setBackground(new java.awt.Color(255, 153, 51));
+        jButtonDelete.setBackground(new java.awt.Color(0, 102, 255));
         jButtonDelete.setEnabled(false);
         jButtonDelete.setFont(new java.awt.Font("Segoe UI Black", 1, 12)); // NOI18N
         jButtonDelete.setForeground(new java.awt.Color(255, 255, 255));
         jButtonDelete.addActionListener(this::jButtonDeleteActionPerformed);
 
         jButtonClean.setText("Limpiar");
-        jButtonClean.setBackground(new java.awt.Color(0, 102, 255));
+        jButtonClean.setBackground(new java.awt.Color(51, 102, 255));
         jButtonClean.setFont(new java.awt.Font("Segoe UI Black", 1, 12)); // NOI18N
         jButtonClean.setForeground(new java.awt.Color(255, 255, 255));
         jButtonClean.addActionListener(this::jButtonCleanActionPerformed);
@@ -195,7 +194,6 @@ public class JFrameFatteningLot extends javax.swing.JFrame {
         jTextFieldId.setEditable(false);
 
         jLabelBirthdate.setText("Fecha nacimiento:");
-        jLabelBirthdate.setDoubleBuffered(true);
         jLabelBirthdate.setFont(new java.awt.Font("Segoe UI Black", 1, 12)); // NOI18N
 
         jLabelEmail.setText("Densidad:");
@@ -312,7 +310,7 @@ public class JFrameFatteningLot extends javax.swing.JFrame {
             layout.createParallelGroup(javax.swing.GroupLayout.Alignment.LEADING)
             .addGroup(layout.createSequentialGroup()
                 .addComponent(jPanel1, javax.swing.GroupLayout.PREFERRED_SIZE, javax.swing.GroupLayout.DEFAULT_SIZE, javax.swing.GroupLayout.PREFERRED_SIZE)
-                .addContainerGap(21, Short.MAX_VALUE))
+                .addContainerGap(19, Short.MAX_VALUE))
         );
 
         pack();

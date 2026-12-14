@@ -1,17 +1,18 @@
-/*
- * Click nbfs://nbhost/SystemFileSystem/Templates/Licenses/license-default.txt to change this license
- * Click nbfs://nbhost/SystemFileSystem/Templates/Classes/Interface.java to edit this template
- */
 package co.edu.sena.exerciseagentea.controller;
-
 
 
 import co.edu.sena.exerciseagentea.model.FatteningLot;
 import java.util.List;
 
+/*
+ * Click nbfs://nbhost/SystemFileSystem/Templates/Licenses/license-default.txt to change this license
+ * Click nbfs://nbhost/SystemFileSystem/Templates/Classes/Interface.java to edit this template
+ */
+
+
 /**
  * Fecha: 11/12/2026
- * @author Gabriela
+ * @autora gabriela isaziga garcia
  * Objetivo: interface controlador lote de engorde
  */
 public interface IFatteningLotController {

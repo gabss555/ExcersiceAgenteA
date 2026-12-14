@@ -9,11 +9,10 @@ import co.edu.sena.exerciseagentea.model.Shed;
 import java.util.ArrayList;
 import java.util.List;
 
-
 /**
- * Fecha: 11/12/2026
- * @autora: Gabriela Isaziga Garcia
- * Objetivo: Almacen de datos o lista de datos
+ * Fecha: 12/11/2026
+ * @autora gabriela isaziga garcia
+ * Objetivo: almacen de datos o listas de datos
  */
 public class DataStore {
     private static List<Shed> shedList = new ArrayList<>();
@@ -37,5 +36,4 @@ public class DataStore {
     public static List<Line> getLineList() {
         return lineList;
     }
-    
 }

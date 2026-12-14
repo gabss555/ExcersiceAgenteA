@@ -1,8 +1,10 @@
+package co.edu.sena.exerciseagentea.model;
+
 /*
  * Click nbfs://nbhost/SystemFileSystem/Templates/Licenses/license-default.txt to change this license
  * Click nbfs://nbhost/SystemFileSystem/Templates/Classes/Class.java to edit this template
  */
-package co.edu.sena.exerciseagentea.model;
+
 
 import java.io.Serializable;
 import java.util.Collection;
@@ -18,9 +20,9 @@ import javax.persistence.OneToMany;
 import javax.persistence.Table;
 
 /**
- * Fecha: 11/12/2026
- * @author Gabriela isaziga Garcia
- * Objetivo: usuario
+ * fecha: 12/11/2026
+ * @autora gabriela isaziga garcia
+ * objetivo: Linea
  */
 @Entity
 @Table(name = "line")
